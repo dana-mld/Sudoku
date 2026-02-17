@@ -9,6 +9,19 @@ A Windows console-based Sudoku game implemented in C++.
 - Hint system
 - Undo 
 - Colored console interface
+## Algorithm
+
+The solver uses recursive backtracking:
+
+1. Identify empty cells
+2. Try values 1–9
+3. Check row, column, and 3x3 constraints
+4. Backtrack on failure
+
+Puzzle generation:
+- Randomly fills diagonal submatrices
+- Solves the full board
+- Removes symmetric cells based on difficulty
 
 ## Technologies
 - C++
