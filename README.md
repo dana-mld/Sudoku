@@ -34,3 +34,14 @@ g++ sudoku.cpp -o sudoku.exe
 ./sudoku.exe
 
 Note: Works only on Windows because it uses <windows.h> and <conio.h>.
+## Screenshots
+
+### Start Menu
+![Start Menu](screenshots/menu.png)
+
+### Gameplay
+![Gameplay](screenshots/game.png)
+
+### Messages 
+![Solved](screenshots/congrats.png)
+![Failed](screenshots/gameOver.png)
